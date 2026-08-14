@@ -2,7 +2,7 @@
 
 Aplicación interactiva para convertir Pesos Chilenos (CLP) a diferentes divisas en tiempo real, obteniendo las tasas de cambio de la API de **mindicador.cl** y generando un gráfico histórico interactivo con los valores de los últimos 10 días.
 
-👉 **[Ver el Menú Principal en Vivo Aquí](https://kisarubilar.github.io/prueba-conversor-monedas/)**
+👉 **[Ver en Vivo Aquí](https://kisarubilar.github.io/prueba-conversor-monedas/)**
 
 ---
 
